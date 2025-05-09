@@ -1,0 +1,15 @@
+测试报告
+开始时间: 20250413-153329
+结束时间: 20250413-153934
+目标事件数: 5000
+执行事件数: 0
+崩溃次数: 16
+截图数量: 16
+测试目录: D:\自动化 - 副本\test_case\monkey_results
+
+崩溃日志:
+
+bash arg: --ignore-crashesargs: [-p, com.svw.sc.mos, -v, -v, --throttle, 300, --ignore-crashes, --ignore-timeouts, 5000]arg: "--ignore-crashes"arg="--ignore-crashes" mCurArgData="null" mNextArg=7 argwas="--ignore-crashes" nextarg="--ignore-timeouts"Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)
+
+结论:
+发现崩溃！建议检查日志和截图

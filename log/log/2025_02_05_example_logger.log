@@ -1,0 +1,6 @@
+2025-02-05 16:25:19,343 - example_logger - INFO - This is an info message.
+2025-02-05 16:25:19,343 - example_logger - WARNING - This is a warning message.
+2025-02-05 16:25:19,343 - example_logger - ERROR - This is an error message.
+2025-02-05 17:21:07,909 - example_logger - INFO - This is an info message.
+2025-02-05 17:21:07,909 - example_logger - WARNING - This is a warning message.
+2025-02-05 17:21:07,909 - example_logger - ERROR - This is an error message.

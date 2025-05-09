@@ -1,0 +1,16 @@
+user:
+  york:
+    username: 13370072861
+    password: Abc123456
+  laoyan:
+    username: 188xxxxxxxx
+    password: xxxxxxxxxxxxxxxx
+
+test_url: https://api-uat.mos.csvw.com
+
+mysql:
+  db: test_system
+  host: 666.888.999.555
+  password: 123456
+  port: 3306
+  user: root

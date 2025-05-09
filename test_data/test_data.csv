@@ -1,0 +1,55 @@
+import requests
+import json
+
+# 定义请求的URL
+api_url_1 = 'https://api-uat.mos.csvw.com/mos/product/api/v1/app/list?userId=1927291925427142656&vin=LSVUB6E41L2010004'
+
+headers = {
+    'Authorization': 'Bearer eyJraWQiOiI2NzI5NTU5OTk5MDIzNDk5NDYyIiwidHlwIjoiSldUIiwiYWxnIjoiRVMyNTYifQ.eyJzc29pZCI6IjQ2ODM3Nzg0LTU2YWMtNGU1YS1hODkwLTk2NTM2MTJiNTQ4ZiIsInNjcCI6WyJ1c2VyIl0sInN1YiI6IjE5MjcyOTE5MjU0MjcxNDI2NTYiLCJ2ZXIiOiIxLjAiLCJpc3MiOiJtb3MuY3N2dy5jb20iLCJjY2giOiJhcHAiLCJ0eXAiOiJBVCIsImlkdC1pZCI6IjJjNThmN2Q2LTIyMzMtNDNhNC05NzJiLWRiNjYwYWM1MTAxYyIsImhvcyI6IlZXIiwicm9sIjoiU0VDT05EQVJZX1VTRVIiLCJzdHlwIjoiVDMiLCJhdWQiOiJ3d3cuc3Z3LmNvbS5jbiIsInZpbiI6IkxTVlVCNkU0MUwyMDEwMDA0IiwidG50IjoidnciLCJleHAiOjE3MzY4NjY2ODAsImlhdCI6MTczNjgyMzQ4MCwicnQtaWQiOiI2ZDNlNDM1Ni0yOTkyLTRhYTItYTFjMS0zZGZjZTczZjc0NmIiLCJsY3MiOltdLCJqdGkiOiJmOWZhNGVlZC05Nzk1LTQxZGQtYjBiMS04ZDg0ZjE2ZGRiNjQifQ.P4mZXCHXykHb8zdMiMt6oei7CxVtoS4aVmcrgwNWngLLLsB7px4Sw1OAnHC48obgsGowaS6_ZXpHAy_nQzkDJw',
+    'Content-Type': 'application/json; charset=utf-8'
+
+}
+
+# 发送GET请求到第一个API
+response_1 = requests.get(api_url_1, headers=headers)
+
+# 打印响应的状态码和内容
+print("Response Status Code:", response_1.status_code)
+print("Response Content:", response_1.content.decode('utf-8'))
+
+# 检查第一个API的响应状态
+if response_1.status_code == 200:
+    # 提取第一个API响应中的数据
+    data_from_api_1 = response_1.json()  # 假设响应是JSON格式
+
+    # 假设响应数据中包含一个名为'data'的列表，每个元素都有一个'goodsId'字段
+    # 这里需要根据实际的响应数据结构来调整
+    for item in data_from_api_1.get('data', []):
+        # goods_id = item.get('goodsId')
+        if isinstance(item, dict):
+            goods_id = item.get('goodsId')
+        # elif isinstance(item, str):
+            # # 根据字符串的实际格式提取 goods_id
+            # # 例如，如果 goods_id 是字符串的一部分，您可能需要使用正则表达式或字符串操作来提取它
+            # goods_id = extract_goods_id_from_string(item)
+            if goods_id:
+               # 第二个请求url
+                          second_url = 'https://api-uat.mos.csvw.com/mos/product/api/v1/app/getGoodsDetail'
+                          params = {'goodsId': 'goods_id', 'vin': 'LSVUB6E41L2010004'}
+
+                          # 发送第二个请求
+                          response_second = requests.get(second_url, params=params, headers=headers)
+
+                          # 检查第二个响应的状态码
+                          if response_second.status_code == 200:
+                               # 解析第二个响应数据
+                               data_second = response_second.json()
+                               print(data_second)
+                          else:
+                               print(f"第二个请求失败，状态码：{response_second.status_code}")
+                     else:
+                         print("未从第一个响应的某个元素中提取到goodsId")
+                else:
+                     raise ValueError("Unexpected item type in 'data' list")
+        else:
+            print(f"第一个请求失败，状态码：{response_1.status_code}")
