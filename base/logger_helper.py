@@ -1,5 +1,5 @@
 
-import logging
+import my_logging
 import os
 
 def get_logger(name=None):

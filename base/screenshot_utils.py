@@ -2,7 +2,7 @@
 import pyautogui
 from PIL import Image
 import os
-import logging
+import my_logging
 
 # 配置日志
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")

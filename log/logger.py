@@ -64,6 +64,7 @@
 import logging
 import time
 import os
+from logging.handlers import RotatingFileHandler
 
 
 def filePath(directory):
@@ -137,10 +138,38 @@ class Logger(object):
         self.logger.critical(message)
 
 
-# 示例用法
-if __name__ == "__main__":
-    logger = Logger(logger_name='example_logger', level='debug')
-    logger.info('This is an info message.')
-    logger.warning('This is a warning message.')
-    logger.error('This is an error message.')
+# # 示例用法
+# if __name__ == "__main__":
+#     logger = Logger(logger_name='example_logger', level='debug')
+#     logger.info('This is an info message.')
+#     logger.warning('This is a warning message.')
+#     logger.error('This is an error message.')
 
+# 配置日志记录
+logging.basicConfig(
+    level=logging.DEBUG,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    handlers=[
+        logging.FileHandler('log.log'),
+        logging.StreamHandler()
+    ]
+)
+
+# 创建一个日志记录器
+logger = logging.getLogger('example_logger')
+logger.setLevel(logging.DEBUG)
+
+# 创建一个RotatingFileHandler，限制每个日志文件的大小为1MB，保留3个备份
+handler = RotatingFileHandler('log.log', maxBytes=1024*1024, backupCount=3)
+handler.setFormatter(logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s'))
+
+# 添加处理器
+logger.addHandler(handler)
+logger.addHandler(logging.StreamHandler())
+
+# 记录不同级别的日志
+logger.debug('This is a debug message.')
+logger.info('This is an info message.')
+logger.warning('This is a warning message.')
+logger.error('This is an error message.')
+logger.critical('This is a critical message.')

@@ -4,78 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fc012987-0c04-4a14-bab5-bc9fc406698e" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/123.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/base/assert_utils.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/base/request_utils.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common/handle_init.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/config_yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/excel_data/新建 XLSX 工作表.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/log/log/2025_01_17_example_logger.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/log/log/2025_01_23_example_logger.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/log/log/2025_01_24_example_logger.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/log/log/2025_02_05_example_logger.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/log/log/2025_02_19_example_logger.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/log/logger.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login/login.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login/test/test_result.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login/test/test_result/login_test_result.json.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login/test/test_result/result.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login_test_result.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mail.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/page/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/page/demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/run_all.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/send_report.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/somewhere/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/somewhere/api_request.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/somewhere/assert_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/somewhere/operation_excel.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/somewhere/read_yaml.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/165.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/324.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/345.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/456.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/baidu.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/ceshiceliangbangding.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/denglu_APPtoken_chaxuncheliang.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/dengluhouxujiekoudiaoyong.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/dengluquanxianliebiao.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/dingdanqudiyigeshangping.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/duquceshiyongli.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/duquwenjianzhixingjieguo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/fasongbaogao.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/huoqushangpingliebiaodi2geshangpingxiadang.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/liebiaotiqudi3geshangping.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/monkey.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/monkeyrizhimd.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/monkeyyoujietu.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/monkey截图日志.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/test_demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/test_demo1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/test_denglufangxiang.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/test_denglukuangjia.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/xiangyingtiqushujufangURL.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/yace123.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_case/yuyueshijiaNO.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_cases/test_123.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_data/testcases.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_data/testjiekou.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_reports/report" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_reports/report.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/venv.py" afterDir="false" />
+    <list default="true" id="fc012987-0c04-4a14-bab5-bc9fc406698e" name="Default Changelist" comment="Default Changelist">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/Request.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/Request.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/logger.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/logger_helper.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/logger_helper.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/screenshot_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/screenshot_utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/log/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/log/logger.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -129,100 +64,102 @@
     <option name="showLibraryContents" value="true" />
     <option name="showMembers" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python 测试.123.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.124.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.14.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.ceshiceliangbangding.TestExample 的 pytest.executor": "Run",
-    "Python 测试.conftest.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.dengluhouxujiekoudiaoyong.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.dengluquanxianliebiao.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.dingdanqudiyigeshangping.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.huoqushangpingliebiaodi2geshangpingxiadang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.liebiaotiqudi3geshangping.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.login.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.pytest (ceshiceliangbangding.py 内).executor": "Run",
-    "Python 测试.pytest (conftest.py 内).executor": "Run",
-    "Python 测试.pytest (denglu_APPtoken_chaxuncheliang.py 内).executor": "Run",
-    "Python 测试.pytest (duquceshiyongli.py 内).executor": "Run",
-    "Python 测试.pytest (huoqushouchangjia.py 内).executor": "Run",
-    "Python 测试.pytest (monkey  baogao.py 内).executor": "Run",
-    "Python 测试.pytest (test_demo1.py 内).executor": "Run",
-    "Python 测试.pytest (test_denglufangxiang.py 内).executor": "Run",
-    "Python 测试.pytest (test_example.py 内).executor": "Run",
-    "Python 测试.pytest (test_getRequestJson jiekouceshiyongli.py 内).executor": "Run",
-    "Python 测试.pytest (test_post.py 内).executor": "Run",
-    "Python 测试.pytest (test_sample.py 内).executor": "Run",
-    "Python 测试.pytest for 123.TestExample.executor": "Run",
-    "Python 测试.shili.test_example 的 pytest.executor": "Run",
-    "Python 测试.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_case.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_case.shiyong.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_case.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_denglufangxiang.TestLogin 的 pytest.executor": "Run",
-    "Python 测试.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_example.TestExample 的 pytest.executor": "Run",
-    "Python 测试.test_example.TestExample.test_another_request 的 pytest.executor": "Run",
-    "Python 测试.test_example.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_example.test_example_function 的 pytest.executor": "Run",
-    "Python 测试.test_getRequestJson jiekouceshiyongli.TestRequestOne.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.test_huoqushouchangjia.TestRequestOne 的 pytest.executor": "Run",
-    "Python 测试.test_huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor": "Run",
-    "Python.14.executor": "Run",
-    "Python.Appium 进入vw APP.executor": "Run",
-    "Python.MONKEY WANGZHENG.executor": "Run",
-    "Python.Request.executor": "Run",
-    "Python._callers.executor": "Run",
-    "Python.appium_myapp.executor": "Run",
-    "Python.assert_utils.executor": "Run",
-    "Python.conftest (1).executor": "Run",
-    "Python.conftest.executor": "Run",
-    "Python.duquwenjianzhixingjieguo.executor": "Run",
-    "Python.fasongbaogao.executor": "Run",
-    "Python.generate_report.executor": "Run",
-    "Python.handle.json.executor": "Run",
-    "Python.handle_apirequest.executor": "Run",
-    "Python.handle_exceldata.executor": "Run",
-    "Python.handle_init.executor": "Run",
-    "Python.handle_log.executor": "Run",
-    "Python.logger.executor": "Run",
-    "Python.login_utils.executor": "Run",
-    "Python.monkey.executor": "Run",
-    "Python.monkeyrizhimd.executor": "Run",
-    "Python.monkeyyoujietu.executor": "Run",
-    "Python.monkey截图日志.executor": "Run",
-    "Python.namedlist.executor": "Run",
-    "Python.request_utils.executor": "Run",
-    "Python.run_all.executor": "Run",
-    "Python.run_tests.executor": "Run",
-    "Python.run_tests_with_allure (1).executor": "Run",
-    "Python.run_tests_with_allure.executor": "Run",
-    "Python.scratch_1.executor": "Run",
-    "Python.screenshot_utils.executor": "Run",
-    "Python.script.executor": "Run",
-    "Python.some_module.executor": "Run",
-    "Python.venv.executor": "Run",
-    "Python.vw账号登录.executor": "Run",
-    "Python.登录断言.executor": "Run",
-    "Python.直接进入对应元素.executor": "Run",
-    "Python.自动乱点测试崩溃情况no.executor": "Run",
-    "Python.获取收藏夹中家和地址.executor": "Run",
-    "Python.通过指定的VIN号查询车辆的绑定状态信息.executor": "Run",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/自动化 - 副本",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python 测试.123.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.124.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.14.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.ceshiceliangbangding.TestExample 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.conftest.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.dengluhouxujiekoudiaoyong.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.dengluquanxianliebiao.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.dingdanqudiyigeshangping.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.huoqushangpingliebiaodi2geshangpingxiadang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.liebiaotiqudi3geshangping.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.login.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (ceshiceliangbangding.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (conftest.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (denglu_APPtoken_chaxuncheliang.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (duquceshiyongli.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (huoqushouchangjia.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (monkey  baogao.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_demo1.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_denglufangxiang.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_example.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_getRequestJson jiekouceshiyongli.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_post.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_sample.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest for 123.TestExample.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.shili.test_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_case.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_case.shiyong.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_case.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglufangxiang.TestLogin 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.TestExample 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.TestExample.test_another_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.test_example_function 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_getRequestJson jiekouceshiyongli.TestRequestOne.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_huoqushouchangjia.TestRequestOne 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.14.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Appium 进入vw APP.executor&quot;: &quot;Run&quot;,
+    &quot;Python.MONKEY WANGZHENG.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Request.executor&quot;: &quot;Run&quot;,
+    &quot;Python._callers.executor&quot;: &quot;Run&quot;,
+    &quot;Python.appium_myapp.executor&quot;: &quot;Run&quot;,
+    &quot;Python.assert_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.conftest (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.conftest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.duquwenjianzhixingjieguo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fasongbaogao.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generate_report.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle.json.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_apirequest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_exceldata.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_init.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_log.executor&quot;: &quot;Run&quot;,
+    &quot;Python.logger.executor&quot;: &quot;Run&quot;,
+    &quot;Python.logging.executor&quot;: &quot;Run&quot;,
+    &quot;Python.login_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkey.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkeyrizhimd.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkeyyoujietu.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkey截图日志.executor&quot;: &quot;Run&quot;,
+    &quot;Python.my_logging (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.namedlist.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_all.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_tests.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_tests_with_allure (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_tests_with_allure.executor&quot;: &quot;Run&quot;,
+    &quot;Python.scratch_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.screenshot_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.script.executor&quot;: &quot;Run&quot;,
+    &quot;Python.some_module.executor&quot;: &quot;Run&quot;,
+    &quot;Python.venv.executor&quot;: &quot;Run&quot;,
+    &quot;Python.vw账号登录.executor&quot;: &quot;Run&quot;,
+    &quot;Python.登录断言.executor&quot;: &quot;Run&quot;,
+    &quot;Python.直接进入对应元素.executor&quot;: &quot;Run&quot;,
+    &quot;Python.自动乱点测试崩溃情况no.executor&quot;: &quot;Run&quot;,
+    &quot;Python.获取收藏夹中家和地址.executor&quot;: &quot;Run&quot;,
+    &quot;Python.通过指定的VIN号查询车辆的绑定状态信息.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/自动化 - 副本&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/新建临时文件": [
-      "JSON"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/新建临时文件&quot;: [
+      &quot;JSON&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\自动化 - 副本" />
@@ -232,7 +169,29 @@
       <recent name="D:\自动化 - 副本\test_data" />
     </key>
   </component>
-  <component name="RunManager" selected="Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest">
+  <component name="RunManager" selected="Python.logger">
+    <configuration name="logger" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="自动化 - 副本" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/log" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/log/logger.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="自动化" />
       <option name="ENV_FILES" value="" />
@@ -255,7 +214,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="scratch_1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="my_logging (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="自动化 - 副本" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -264,11 +223,33 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$APPLICATION_CONFIG_DIR$/scratches" />
-      <option name="IS_MODULE_SDK" value="false" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/base" />
+      <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$APPLICATION_CONFIG_DIR$/scratches/scratch_1.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/base/my_logging.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="my_logging" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="自动化 - 副本" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/base" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="D:\自动化 - 副本\base\my_logging.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -292,23 +273,6 @@
       <option name="_new_additionalArguments" value="&quot;&quot;" />
       <option name="_new_target" value="&quot;base.test_access_token_quanjubianliang.TestExample.test_post_example&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="pytest (test_demo1.py 内)" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="自动化 - 副本" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/test_case/test_demo1.py&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
       <method v="2" />
     </configuration>
     <configuration name="test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
@@ -362,39 +326,22 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="test_example.test_example_function 的 pytest" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="自动化 - 副本" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/base" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;test_example.test_example_function&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
     <list>
       <item itemvalue="Python.main" />
-      <item itemvalue="Python.scratch_1" />
+      <item itemvalue="Python.logger" />
+      <item itemvalue="Python.my_logging" />
+      <item itemvalue="Python.my_logging (1)" />
       <item itemvalue="Python 测试.test_case.框架登录.TestExample.test_post_example 的 pytest" />
-      <item itemvalue="Python 测试.pytest (test_demo1.py 内)" />
       <item itemvalue="Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest" />
       <item itemvalue="Python 测试.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest" />
-      <item itemvalue="Python 测试.test_example.test_example_function 的 pytest" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.logger" />
+        <item itemvalue="Python.my_logging (1)" />
+        <item itemvalue="Python.my_logging" />
         <item itemvalue="Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest" />
         <item itemvalue="Python 测试.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest" />
-        <item itemvalue="Python 测试.pytest (test_demo1.py 内)" />
-        <item itemvalue="Python.scratch_1" />
-        <item itemvalue="Python 测试.test_example.test_example_function 的 pytest" />
       </list>
     </recent_temporary>
   </component>
@@ -414,6 +361,15 @@
       <option name="presentableId" value="Default" />
       <updated>1737008045332</updated>
     </task>
+    <task id="LOCAL-00001" summary="Default Changelist">
+      <option name="closed" value="true" />
+      <created>1746782346156</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1746782346156</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -476,6 +432,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Default Changelist" />
+    <option name="LAST_COMMIT_MESSAGE" value="Default Changelist" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
