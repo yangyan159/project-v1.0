@@ -95,7 +95,7 @@ def main():
     now = datetime.now()
     # 检查是否为下午14点45分（假设脚本需要在该时间执行）
     # 注意：这里的时间设置应该根据您的实际需求进行调整
-    if now.hour == 16 and now.minute > 5 :
+    if now.hour == 10 and now.minute > 5 :
     # if now.hour == 16 and now.minute == 5 and now.second == 0:
         report = run_login_and_generate_report()
         if report:

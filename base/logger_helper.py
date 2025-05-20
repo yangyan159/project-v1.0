@@ -1,5 +1,5 @@
 
-import my_logging
+import custom_logging
 import os
 
 def get_logger(name=None):
@@ -9,17 +9,17 @@ def get_logger(name=None):
     :param name: 日志记录器的名称，默认为 None（使用根记录器）。
     :return: 日志记录器实例。
     """
-    logger = logging.getLogger(name)
-    logger.setLevel(logging.DEBUG)  # 设置日志级别
+    logger = my_logging.getLogger(name)
+    logger.setLevel(my_logging.DEBUG)  # 设置日志级别
 
     # 避免重复添加处理器
     if not logger.handlers:
         # 创建控制台处理器并设置级别为 DEBUG
-        ch = logging.StreamHandler()
-        ch.setLevel(logging.DEBUG)
+        ch = my_logging.StreamHandler()
+        ch.setLevel(my_logging.DEBUG)
 
         # 创建格式化器并将其添加到处理器
-        formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+        formatter = my_logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
         ch.setFormatter(formatter)
 
         # 将处理器添加到日志记录器

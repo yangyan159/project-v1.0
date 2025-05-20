@@ -1,6 +1,6 @@
 
 import requests
-import my_logging
+import custom_logging
 
 # 配置日志记录器
 logging.basicConfig(level=logging.ERROR)

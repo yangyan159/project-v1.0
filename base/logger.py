@@ -1,6 +1,6 @@
 
 
-import my_logging
+import custom_logging
 import os
 
 def get_logger(name=None):
@@ -14,7 +14,7 @@ def get_logger(name=None):
 
         # 文件处理器
         fh = logging.FileHandler('test.log')
-        fh.setLevel(logging.DEBUG)
+        fh.setLevel(ogging.DEBUG)
 
         formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
         ch.setFormatter(formatter)
