@@ -1,0 +1,579 @@
+[17:58:55][INFO] 开始执行命令: adb shell monkey -p com.svw.sc.mos -v -v --throttle 300 --ignore-crashes --ignore-timeouts 5000
+[17:58:55][INFO] 测试开始时间: 20250520-175855
+[17:58:55][INFO] 目标事件数: 5000
+[17:58:55][DEBUG] bash arg: -p
+[17:58:55][DEBUG] bash arg: com.svw.sc.mos
+[17:58:55][DEBUG] bash arg: -v
+[17:58:55][DEBUG] bash arg: -v
+[17:58:55][DEBUG] bash arg: --throttle
+[17:58:55][DEBUG] bash arg: 300
+[17:58:55][DEBUG] bash arg: --ignore-crashes
+[17:58:55][DEBUG] bash arg: --ignore-timeouts
+[17:58:55][DEBUG] bash arg: 5000
+[17:58:56][DEBUG] args: [-p, com.svw.sc.mos, -v, -v, --throttle, 300, --ignore-crashes, --ignore-timeouts, 5000]
+[17:58:56][DEBUG] arg: "-p"
+[17:58:56][DEBUG] arg: "com.svw.sc.mos"
+[17:58:56][DEBUG] arg: "-v"
+[17:58:56][DEBUG] arg: "-v"
+[17:58:56][DEBUG] arg: "--throttle"
+[17:58:56][DEBUG] arg: "300"
+[17:58:56][DEBUG] arg: "--ignore-crashes"
+[17:58:56][DEBUG] arg: "--ignore-timeouts"
+[17:58:56][DEBUG] arg: "5000"
+[17:58:56][DEBUG] data="com.svw.sc.mos"
+[17:58:56][DEBUG] arg="--throttle" mCurArgData="null" mNextArg=5 argwas="--throttle" nextarg="300"
+[17:58:56][DEBUG] data="300"
+[17:58:56][DEBUG] arg="--ignore-crashes" mCurArgData="null" mNextArg=7 argwas="--ignore-crashes" nextarg="--ignore-timeouts"
+[17:58:56][DEBUG] arg="--ignore-timeouts" mCurArgData="null" mNextArg=8 argwas="--ignore-timeouts" nextarg="5000"
+[17:58:56][DEBUG] :Monkey: seed=1747761961291 count=5000
+[17:58:56][DEBUG] :AllowPackage: com.svw.sc.mos
+[17:58:56][DEBUG] :IncludeCategory: android.intent.category.LAUNCHER
+[17:58:56][DEBUG] :IncludeCategory: android.intent.category.MONKEY
+[17:58:56][DEBUG] // Selecting main activities from category android.intent.category.LAUNCHER
+[17:58:56][DEBUG] //   + Using main activity com.svw.sc.mos.views.SplashActivity (from package com.svw.sc.mos)
+[17:58:56][DEBUG] // Selecting main activities from category android.intent.category.MONKEY
+[17:58:56][DEBUG] // Seeded: 1747761961291
+[17:58:56][DEBUG] // Event percentages:
+[17:58:56][DEBUG] //   0: 15.0%
+[17:58:56][DEBUG] //   1: 10.0%
+[17:58:56][DEBUG] //   2: 2.0%
+[17:58:56][DEBUG] //   3: 15.0%
+[17:58:56][DEBUG] //   4: -0.0%
+[17:58:56][DEBUG] //   5: -0.0%
+[17:58:56][DEBUG] //   6: 25.0%
+[17:58:56][DEBUG] //   7: 15.0%
+[17:58:56][DEBUG] //   8: 2.0%
+[17:58:56][DEBUG] //   9: 2.0%
+[17:58:56][DEBUG] //   10: 1.0%
+[17:58:56][DEBUG] //   11: 13.0%
+[17:58:56][DEBUG] :Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.svw.sc.mos/.views.SplashActivity;end
+[17:58:56][DEBUG] // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.svw.sc.mos/.views.SplashActivity } in package com.svw.sc.mos
+[17:58:56][DEBUG] Sleeping for 300 milliseconds
+[17:58:56][DEBUG] :Sending Touch (ACTION_DOWN): 0:(1069.0,61.0)
+[17:58:56][DEBUG] :Sending Touch (ACTION_UP): 0:(1058.0481,76.74885)
+[17:58:56][DEBUG] Sleeping for 300 milliseconds
+[17:58:56][DEBUG] :Sending Touch (ACTION_DOWN): 0:(392.0,1391.0)
+[17:58:56][DEBUG] :Sending Touch (ACTION_MOVE): 0:(395.1196,1391.6963)
+[17:58:56][DEBUG] :Sending Touch (ACTION_MOVE): 0:(399.64893,1407.7551)
+[17:58:56][DEBUG] :Sending Touch (ACTION_MOVE): 0:(410.02444,1416.0833)
+[17:58:56][DEBUG] :Sending Touch (ACTION_MOVE): 0:(416.19708,1424.7975)
+[17:58:56][DEBUG] :Sending Touch (ACTION_MOVE): 0:(417.5793,1436.758)
+[17:58:56][DEBUG] :Sending Touch (ACTION_UP): 0:(421.36227,1445.7845)
+[17:58:56][DEBUG] Sleeping for 300 milliseconds
+[17:58:57][DEBUG] :Sending Touch (ACTION_DOWN): 0:(632.0,299.0)
+[17:58:57][DEBUG] :Sending Touch (ACTION_UP): 0:(631.0854,304.09433)
+[17:58:57][DEBUG] Sleeping for 300 milliseconds
+[17:58:57][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:58:57][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:58:57][DEBUG] Sleeping for 300 milliseconds
+[17:58:57][DEBUG] :Sending Key (ACTION_DOWN): 180    // KEYCODE_STB_INPUT
+[17:58:57][DEBUG] :Sending Key (ACTION_UP): 180    // KEYCODE_STB_INPUT
+[17:58:57][DEBUG] Sleeping for 300 milliseconds
+[17:58:58][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:58:58][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:58:58][DEBUG] Sleeping for 300 milliseconds
+[17:58:58][DEBUG] :Sending Key (ACTION_DOWN): 164    // KEYCODE_VOLUME_MUTE
+[17:58:58][DEBUG] :Sending Key (ACTION_UP): 164    // KEYCODE_VOLUME_MUTE
+[17:58:58][DEBUG] Sleeping for 300 milliseconds
+[17:58:58][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:58:58][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:58:58][DEBUG] Sleeping for 300 milliseconds
+[17:58:59][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:58:59][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:58:59][DEBUG] Sleeping for 300 milliseconds
+[17:58:59][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:58:59][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:58:59][DEBUG] Sleeping for 300 milliseconds
+[17:58:59][DEBUG] :Sending Touch (ACTION_DOWN): 0:(627.0,2021.0)
+[17:58:59][DEBUG] :Sending Touch (ACTION_UP): 0:(627.292,2010.5526)
+[17:58:59][DEBUG] Sleeping for 300 milliseconds
+[17:58:59][DEBUG] // Allowing start of Intent { cmp=com.svw.sc.mos/.main.ui.home.ui.CustomWebViewActivity } in package com.svw.sc.mos
+[17:59:00][DEBUG] :Sending Touch (ACTION_DOWN): 0:(576.0,147.0)
+[17:59:00][DEBUG] :Sending Touch (ACTION_UP): 0:(576.2232,136.85368)
+[17:59:00][DEBUG] Sleeping for 300 milliseconds
+[17:59:00][DEBUG] :Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+[17:59:00][DEBUG] :Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+[17:59:00][DEBUG] Sleeping for 300 milliseconds
+[17:59:00][DEBUG] :Sending Touch (ACTION_DOWN): 0:(576.0,996.0)
+[17:59:00][DEBUG] :Sending Touch (ACTION_POINTER_DOWN 1): 0:(579.0748,980.65656) 1:(775.0,740.0)
+[17:59:00][DEBUG] :Sending Touch (ACTION_MOVE): 0:(586.0462,976.30524) 1:(777.6573,739.89655)
+[17:59:00][DEBUG] :Sending Touch (ACTION_MOVE): 0:(589.1413,969.0824) 1:(784.7357,739.88434)
+[17:59:00][DEBUG] :Sending Touch (ACTION_MOVE): 0:(597.88574,965.50854) 1:(789.493,739.83777)
+[17:59:00][DEBUG] :Sending Touch (ACTION_MOVE): 0:(604.42664,949.4349) 1:(796.46,739.7312)
+[17:59:00][DEBUG] :Sending Touch (ACTION_MOVE): 0:(604.66864,945.8616) 1:(799.64404,739.6129)
+[17:59:00][DEBUG] :Sending Touch (ACTION_MOVE): 0:(608.83215,935.38745) 1:(805.36487,739.6079)
+[17:59:00][DEBUG] :Sending Touch (ACTION_POINTER_UP 1): 0:(610.2042,926.5678) 1:(808.62476,739.5226)
+[17:59:00][DEBUG] :Sending Touch (ACTION_UP): 0:(612.4473,924.94916)
+[17:59:00][DEBUG] Sleeping for 300 milliseconds
+[17:59:00][DEBUG] :Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+[17:59:00][DEBUG] :Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+[17:59:00][DEBUG] Sleeping for 300 milliseconds
+[17:59:01][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:01][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:01][DEBUG] Sleeping for 300 milliseconds
+[17:59:01][DEBUG] // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] pkg=com.huawei.android.launcher cmp=com.huawei.android.launcher/.unihome.UniHomeLauncher } in package com.huawei.android.launcher
+[17:59:01][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:01][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:01][DEBUG] Sleeping for 300 milliseconds
+[17:59:01][DEBUG] :Sending Touch (ACTION_DOWN): 0:(883.0,1813.0)
+[17:59:01][DEBUG] :Sending Touch (ACTION_UP): 0:(893.73724,1822.0695)
+[17:59:01][DEBUG] Sleeping for 300 milliseconds
+[17:59:01][DEBUG] // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.huawei.browser/.BrowserMainActivity } in package com.huawei.browser
+[17:59:02][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:02][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:02][DEBUG] Sleeping for 300 milliseconds
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,3.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,1.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-1.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-4.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,3.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,1.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,2.0)
+[17:59:02][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-2.0)
+[17:59:02][DEBUG] :Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+[17:59:02][DEBUG] :Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+[17:59:02][DEBUG] Sleeping for 300 milliseconds
+[17:59:02][DEBUG] :Sending Touch (ACTION_DOWN): 0:(59.0,1062.0)
+[17:59:02][DEBUG] :Sending Touch (ACTION_UP): 0:(57.503452,1046.3923)
+[17:59:02][DEBUG] Sleeping for 300 milliseconds
+[17:59:02][DEBUG] // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.rhp/com.example.rpa.technology.cariad.cat.remoteparkassist.vwplugin.screens.FunctionModeActivity } in package com.example.rhp
+[17:59:03][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:59:03][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:59:03][DEBUG] Sleeping for 300 milliseconds
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,4.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-5.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,1.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-5.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-1.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,3.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,4.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-5.0)
+[17:59:03][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,4.0)
+[17:59:03][DEBUG] :Sending Key (ACTION_DOWN): 164    // KEYCODE_VOLUME_MUTE
+[17:59:03][DEBUG] :Sending Key (ACTION_UP): 164    // KEYCODE_VOLUME_MUTE
+[17:59:03][DEBUG] Sleeping for 300 milliseconds
+[17:59:03][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:59:03][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:59:03][DEBUG] Sleeping for 300 milliseconds
+[17:59:04][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:04][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:04][DEBUG] Sleeping for 300 milliseconds
+[17:59:04][DEBUG] :Sending Key (ACTION_DOWN): 164    // KEYCODE_VOLUME_MUTE
+[17:59:04][DEBUG] :Sending Key (ACTION_UP): 164    // KEYCODE_VOLUME_MUTE
+[17:59:04][DEBUG] Sleeping for 300 milliseconds
+[17:59:04][DEBUG] :Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+[17:59:04][DEBUG] :Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+[17:59:04][DEBUG] Sleeping for 300 milliseconds
+[17:59:05][DEBUG] :Sending Touch (ACTION_DOWN): 0:(206.0,368.0)
+[17:59:05][DEBUG] :Sending Touch (ACTION_UP): 0:(210.7009,366.4183)
+[17:59:05][DEBUG] Sleeping for 300 milliseconds
+[17:59:05][DEBUG] :Sending Touch (ACTION_DOWN): 0:(808.0,1503.0)
+[17:59:05][DEBUG] :Sending Touch (ACTION_MOVE): 0:(805.83167,1497.2135)
+[17:59:05][DEBUG] :Sending Touch (ACTION_MOVE): 0:(804.3992,1486.7925)
+[17:59:05][DEBUG] :Sending Touch (ACTION_MOVE): 0:(803.5356,1485.2335)
+[17:59:05][DEBUG] :Sending Touch (ACTION_MOVE): 0:(802.15656,1481.9849)
+[17:59:05][DEBUG] :Sending Touch (ACTION_MOVE): 0:(800.01324,1478.3564)
+[17:59:05][DEBUG] :Sending Touch (ACTION_MOVE): 0:(797.3037,1475.4763)
+[17:59:05][DEBUG] :Sending Touch (ACTION_UP): 0:(795.16986,1466.1848)
+[17:59:05][DEBUG] Sleeping for 300 milliseconds
+[17:59:05][DEBUG] :Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.svw.sc.mos/.views.SplashActivity;end
+[17:59:05][DEBUG] // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.svw.sc.mos/.views.SplashActivity } in package com.svw.sc.mos
+[17:59:05][DEBUG] Sleeping for 300 milliseconds
+[17:59:05][DEBUG] :Sending Key (ACTION_DOWN): 263    // KEYCODE_NAVIGATE_OUT
+[17:59:06][DEBUG] // Injection Failed
+[17:59:06][DEBUG] //[calendar_time:2025-05-20 17:59:07.067  system_uptime:1311180]
+[17:59:06][DEBUG] // Sending event #100
+[17:59:06][DEBUG] :Sending Key (ACTION_UP): 263    // KEYCODE_NAVIGATE_OUT
+[17:59:06][DEBUG] Sleeping for 300 milliseconds
+[17:59:06][DEBUG] :Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+[17:59:06][DEBUG] :Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+[17:59:06][DEBUG] Sleeping for 300 milliseconds
+[17:59:07][DEBUG] :Sending Key (ACTION_DOWN): 103    // KEYCODE_BUTTON_R1
+[17:59:07][DEBUG] :Sending Key (ACTION_UP): 103    // KEYCODE_BUTTON_R1
+[17:59:07][DEBUG] Sleeping for 300 milliseconds
+[17:59:07][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:07][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:07][DEBUG] Sleeping for 300 milliseconds
+[17:59:07][DEBUG] // Allowing start of Intent { cmp=com.svw.sc.mos/.main.ui.MainActivity } in package com.svw.sc.mos
+[17:59:07][DEBUG] // activityResuming(com.svw.sc.mos)
+[17:59:07][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,1.0)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,-3.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-2.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,2.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,1.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-5.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,0.0)
+[17:59:08][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,0.0)
+[17:59:08][DEBUG] :Sending Touch (ACTION_DOWN): 0:(382.0,770.0)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(365.60242,769.94116)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(357.96072,769.8615)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(356.2181,769.842)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(354.5779,769.79834)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(350.05017,769.7586)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(333.17477,769.7307)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(316.5698,769.6739)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_MOVE): 0:(312.05853,769.64264)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] :Sending Touch (ACTION_UP): 0:(299.0433,769.5666)
+[17:59:08][DEBUG] // Injection Failed
+[17:59:08][DEBUG] Sleeping for 300 milliseconds
+[17:59:08][DEBUG] // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] hwFlg=0x400000 cmp=com.huawei.android.launcher/.unihome.UniHomeLauncher } in package com.huawei.android.launcher
+[17:59:08][DEBUG] :Sending Key (ACTION_DOWN): 265    // KEYCODE_STEM_1
+[17:59:08][DEBUG] :Sending Key (ACTION_UP): 265    // KEYCODE_STEM_1
+[17:59:08][DEBUG] Sleeping for 300 milliseconds
+[17:59:08][DEBUG] // activityResuming(com.svw.sc.mos)
+[17:59:09][DEBUG] :Sending Touch (ACTION_DOWN): 0:(186.0,1123.0)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(198.18436,1122.4691)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(198.84612,1120.0409)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(218.90147,1119.6118)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(225.97324,1114.1846)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(235.0803,1106.7964)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(236.89665,1098.6361)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(247.72598,1089.0004)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(269.98953,1086.7512)
+[17:59:09][DEBUG] :Sending Touch (ACTION_UP): 0:(283.01,1076.5671)
+[17:59:09][DEBUG] Sleeping for 300 milliseconds
+[17:59:09][DEBUG] :Sending Touch (ACTION_DOWN): 0:(50.0,595.0)
+[17:59:09][DEBUG] :Sending Touch (ACTION_MOVE): 0:(38.1589,600.6037)
+[17:59:09][DEBUG] :Sending Touch (ACTION_UP): 0:(36.734818,612.36554)
+[17:59:09][DEBUG] Sleeping for 300 milliseconds
+[17:59:09][DEBUG] :Sending Key (ACTION_DOWN): 24    // KEYCODE_VOLUME_UP
+[17:59:09][DEBUG] :Sending Key (ACTION_UP): 24    // KEYCODE_VOLUME_UP
+[17:59:09][DEBUG] Sleeping for 300 milliseconds
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-1.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,-4.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,-5.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-5.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,4.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,2.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-4.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,2.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-2.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-3.0)
+[17:59:10][DEBUG] :Sending Touch (ACTION_DOWN): 0:(152.0,2064.0)
+[17:59:10][DEBUG] :Sending Touch (ACTION_POINTER_DOWN 1): 0:(151.86464,2085.771) 1:(940.0,1521.0)
+[17:59:10][DEBUG] :Sending Touch (ACTION_MOVE): 0:(151.73053,2094.9683) 1:(939.98114,1516.3113)
+[17:59:10][DEBUG] :Sending Touch (ACTION_POINTER_UP 1): 0:(151.72348,2098.826) 1:(939.9689,1510.197)
+[17:59:10][DEBUG] :Sending Touch (ACTION_UP): 0:(151.58589,2109.2424)
+[17:59:10][DEBUG] Sleeping for 300 milliseconds
+[17:59:10][DEBUG] :Sending Key (ACTION_DOWN): 254    // KEYCODE_TV_AUDIO_DESCRIPTION_MIX_DOWN
+[17:59:10][DEBUG] :Sending Key (ACTION_UP): 254    // KEYCODE_TV_AUDIO_DESCRIPTION_MIX_DOWN
+[17:59:10][DEBUG] Sleeping for 300 milliseconds
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-5.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,3.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,3.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-1.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-1.0)
+[17:59:10][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,-4.0)
+[17:59:10][DEBUG] :Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+[17:59:10][DEBUG] :Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+[17:59:10][DEBUG] Sleeping for 300 milliseconds
+[17:59:11][DEBUG] :Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+[17:59:11][DEBUG] :Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+[17:59:11][DEBUG] Sleeping for 300 milliseconds
+[17:59:11][DEBUG] :Sending Touch (ACTION_DOWN): 0:(645.0,691.0)
+[17:59:11][DEBUG] :Sending Touch (ACTION_POINTER_DOWN 1): 0:(651.2748,690.8154) 1:(596.0,998.0)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(653.8573,690.782) 1:(594.46545,1015.75964)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(660.44366,690.62256) 1:(594.2546,1029.3286)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(661.00116,690.171) 1:(590.9552,1031.0216)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(663.1059,689.8439) 1:(588.82324,1032.2117)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(670.52856,689.5298) 1:(585.46,1053.2795)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(677.43915,689.12866) 1:(583.22894,1073.2733)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(684.67944,689.114) 1:(582.33234,1090.097)
+[17:59:11][DEBUG] :Sending Touch (ACTION_MOVE): 0:(689.5181,688.6686) 1:(581.19434,1093.9104)
+[17:59:11][DEBUG] :Sending Touch (ACTION_POINTER_UP 1): 0:(689.7929,688.5085) 1:(580.98035,1110.7915)
+[17:59:11][DEBUG] :Sending Touch (ACTION_UP): 0:(696.4413,688.36444)
+[17:59:11][DEBUG] Sleeping for 300 milliseconds
+[17:59:11][DEBUG] :Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+[17:59:11][DEBUG] :Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+[17:59:11][DEBUG] Sleeping for 300 milliseconds
+[17:59:12][DEBUG] :Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+[17:59:12][DEBUG] :Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+[17:59:12][DEBUG] Sleeping for 300 milliseconds
+[17:59:12][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:12][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:12][DEBUG] Sleeping for 300 milliseconds
+[17:59:12][DEBUG] :Sending Touch (ACTION_DOWN): 0:(578.0,764.0)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(565.0194,766.50226)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(546.4099,767.01514)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(540.5644,769.337)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(535.17114,784.7928)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(523.0255,799.2029)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(516.8744,814.9171)
+[17:59:12][DEBUG] //[calendar_time:2025-05-20 17:59:13.661  system_uptime:1317751]
+[17:59:12][DEBUG] // Sending event #200
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(508.46588,822.09924)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(502.7197,830.88416)
+[17:59:12][DEBUG] :Sending Touch (ACTION_MOVE): 0:(498.02567,832.28046)
+[17:59:12][DEBUG] :Sending Touch (ACTION_UP): 0:(481.0819,841.7458)
+[17:59:12][DEBUG] Sleeping for 300 milliseconds
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,4.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,4.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,0.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,0.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-2.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,-3.0)
+[17:59:13][DEBUG] :Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+[17:59:13][DEBUG] :Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+[17:59:13][DEBUG] Sleeping for 300 milliseconds
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,-3.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,3.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-5.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-5.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-5.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,2.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-3.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-3.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,0.0)
+[17:59:13][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,2.0)
+[17:59:13][DEBUG] :Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+[17:59:13][DEBUG] :Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+[17:59:13][DEBUG] Sleeping for 300 milliseconds
+[17:59:13][DEBUG] :Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+[17:59:13][DEBUG] :Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+[17:59:13][DEBUG] Sleeping for 300 milliseconds
+[17:59:13][DEBUG] // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.orangego.lcdclock/.view.LaunchActivity } in package com.orangego.lcdclock
+[17:59:14][DEBUG] :Sending Key (ACTION_DOWN): 210    // KEYCODE_CALCULATOR
+[17:59:14][DEBUG] :Sending Key (ACTION_UP): 210    // KEYCODE_CALCULATOR
+[17:59:14][DEBUG] Sleeping for 300 milliseconds
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,1.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,2.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-4.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-4.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,4.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-4.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,1.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,1.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,4.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-5.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,-4.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,0.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,3.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,0.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,3.0)
+[17:59:14][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,0.0)
+[17:59:14][DEBUG] :Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+[17:59:14][DEBUG] :Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+[17:59:14][DEBUG] Sleeping for 300 milliseconds
+[17:59:14][DEBUG] // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.orangego.lcdclock/.view.LaunchActivity } in package com.orangego.lcdclock
+[17:59:14][DEBUG] :Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+[17:59:14][DEBUG] :Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+[17:59:14][DEBUG] Sleeping for 300 milliseconds
+[17:59:15][DEBUG] :Sending Touch (ACTION_DOWN): 0:(324.0,1624.0)
+[17:59:15][DEBUG] :Sending Touch (ACTION_MOVE): 0:(343.59924,1626.1714)
+[17:59:15][DEBUG] :Sending Touch (ACTION_MOVE): 0:(363.5426,1628.557)
+[17:59:15][DEBUG] :Sending Touch (ACTION_MOVE): 0:(367.19498,1629.4143)
+[17:59:15][DEBUG] :Sending Touch (ACTION_UP): 0:(385.84494,1629.5459)
+[17:59:15][DEBUG] Sleeping for 300 milliseconds
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,0.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,2.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,-4.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-5.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,-3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-5.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,-5.0)
+[17:59:15][DEBUG] :Sending Touch (ACTION_DOWN): 0:(530.0,2043.0)
+[17:59:15][DEBUG] :Sending Touch (ACTION_UP): 0:(530.05585,2043.2933)
+[17:59:15][DEBUG] Sleeping for 300 milliseconds
+[17:59:15][DEBUG] // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.android.mms/.ui.ConversationList } in package com.android.mms
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,4.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,1.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-4.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,2.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,4.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,3.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_DOWN): 0:(0.0,0.0)
+[17:59:15][DEBUG] :Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+[17:59:15][DEBUG] Sleeping for 300 milliseconds
+[17:59:15][DEBUG] :Sending Key (ACTION_DOWN): 192    // KEYCODE_BUTTON_5
+[17:59:15][DEBUG] :Sending Key (ACTION_UP): 192    // KEYCODE_BUTTON_5
+[17:59:15][DEBUG] Sleeping for 300 milliseconds
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-2.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-1.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,-3.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,0.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-5.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-2.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-2.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-2.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,-3.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,3.0)
+[17:59:16][DEBUG] :Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+[17:59:16][DEBUG] :Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+[17:59:16][DEBUG] Sleeping for 300 milliseconds
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-2.0)
+[17:59:16][DEBUG] //[calendar_time:2025-05-20 17:59:17.443  system_uptime:1321533]
+[17:59:16][DEBUG] // Sending event #300
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,4.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,2.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,1.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-1.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-4.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-2.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-4.0)
+[17:59:16][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-4.0)
+[17:59:16][DEBUG] :Sending Touch (ACTION_DOWN): 0:(935.0,1234.0)
+[17:59:16][DEBUG] :Sending Touch (ACTION_MOVE): 0:(942.4052,1227.3811)
+[17:59:16][DEBUG] :Sending Touch (ACTION_UP): 0:(944.39355,1225.0222)
+[17:59:16][DEBUG] Sleeping for 300 milliseconds
+[17:59:16][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:16][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:16][DEBUG] Sleeping for 300 milliseconds
+[17:59:17][DEBUG] :Sending Key (ACTION_DOWN): 184    // KEYCODE_PROG_GREEN
+[17:59:17][DEBUG] :Sending Key (ACTION_UP): 184    // KEYCODE_PROG_GREEN
+[17:59:17][DEBUG] Sleeping for 300 milliseconds
+[17:59:17][DEBUG] :Sending Touch (ACTION_DOWN): 0:(1050.0,557.0)
+[17:59:17][DEBUG] :Sending Touch (ACTION_UP): 0:(1056.0265,560.87665)
+[17:59:17][DEBUG] Sleeping for 300 milliseconds
+[17:59:17][DEBUG] // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.huawei.music/com.android.mediacenter.PageActivity } in package com.huawei.music
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-3.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-2.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-4.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,1.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-5.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,3.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-4.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,0.0)
+[17:59:17][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-1.0)
+[17:59:17][DEBUG] :Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.svw.sc.mos/.views.SplashActivity;end
+[17:59:17][DEBUG] // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.svw.sc.mos/.views.SplashActivity } in package com.svw.sc.mos
+[17:59:17][DEBUG] Sleeping for 300 milliseconds
+[17:59:18][DEBUG] :Sending Key (ACTION_DOWN): 164    // KEYCODE_VOLUME_MUTE
+[17:59:18][DEBUG] :Sending Key (ACTION_UP): 164    // KEYCODE_VOLUME_MUTE
+[17:59:18][DEBUG] Sleeping for 300 milliseconds
+[17:59:18][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:18][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:18][DEBUG] Sleeping for 300 milliseconds
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-3.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,-2.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,4.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,4.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,1.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,1.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,2.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,-1.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_DOWN): 0:(0.0,0.0)
+[17:59:18][DEBUG] :Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+[17:59:18][DEBUG] Sleeping for 300 milliseconds
+[17:59:19][DEBUG] :Sending Key (ACTION_DOWN): 164    // KEYCODE_VOLUME_MUTE
+[17:59:19][DEBUG] :Sending Key (ACTION_UP): 164    // KEYCODE_VOLUME_MUTE
+[17:59:19][DEBUG] Sleeping for 300 milliseconds
+[17:59:19][DEBUG] :Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+[17:59:19][DEBUG] :Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+[17:59:19][DEBUG] Sleeping for 300 milliseconds
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,2.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,3.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-3.0,-5.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,-4.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(4.0,-2.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,-5.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,2.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+[17:59:19][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+[17:59:19][DEBUG] :Sending Key (ACTION_DOWN): 92    // KEYCODE_PAGE_UP
+[17:59:19][DEBUG] :Sending Key (ACTION_UP): 92    // KEYCODE_PAGE_UP
+[17:59:19][DEBUG] Sleeping for 300 milliseconds
+[17:59:20][DEBUG] :Sending Touch (ACTION_DOWN): 0:(372.0,798.0)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(372.3608,803.6636)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(372.42596,803.91064)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(372.48935,806.52094)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(372.64417,810.3796)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(373.31494,816.1983)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(373.85226,821.4922)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(374.17078,825.3281)
+[17:59:20][DEBUG] :Sending Touch (ACTION_MOVE): 0:(374.7594,830.55634)
+[17:59:20][DEBUG] :Sending Touch (ACTION_UP): 0:(374.96786,833.44403)
+[17:59:20][DEBUG] Sleeping for 300 milliseconds
+[17:59:20][DEBUG] :Sending Key (ACTION_DOWN): 69    // KEYCODE_MINUS
+[17:59:20][DEBUG] :Sending Key (ACTION_UP): 69    // KEYCODE_MINUS
+[17:59:20][DEBUG] Sleeping for 300 milliseconds
+[17:59:20][DEBUG] :Sending Touch (ACTION_DOWN): 0:(719.0,251.0)
+[17:59:20][DEBUG] :Sending Touch (ACTION_UP): 0:(724.679,251.92943)
+[17:59:20][DEBUG] Sleeping for 300 milliseconds
+[17:59:20][DEBUG] // Allowing start of Intent { cmp=com.svw.sc.mos/.main.ui.search.ui.SearchActivity } in package com.svw.sc.mos
+[17:59:21][DEBUG] :Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+[17:59:21][DEBUG] :Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+[17:59:21][DEBUG] Sleeping for 300 milliseconds
+[17:59:21][DEBUG] :Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+[17:59:21][DEBUG] :Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+[17:59:21][DEBUG] Sleeping for 300 milliseconds
+[17:59:21][DEBUG] :Sending Touch (ACTION_DOWN): 0:(532.0,1419.0)
+[17:59:21][DEBUG] :Sending Touch (ACTION_MOVE): 0:(532.9688,1415.6343)
+[17:59:21][DEBUG] :Sending Touch (ACTION_MOVE): 0:(533.0506,1400.9598)
+[17:59:21][DEBUG] :Sending Touch (ACTION_MOVE): 0:(533.19995,1392.6664)
+[17:59:21][DEBUG] :Sending Touch (ACTION_MOVE): 0:(533.90356,1386.1256)
+[17:59:21][DEBUG] :Sending Touch (ACTION_MOVE): 0:(534.4004,1380.331)
+[17:59:21][DEBUG] :Sending Touch (ACTION_UP): 0:(535.23303,1372.6438)
+[17:59:21][DEBUG] Sleeping for 300 milliseconds
+[17:59:21][DEBUG] :Sending Touch (ACTION_DOWN): 0:(758.0,1831.0)
+[17:59:22][DEBUG] :Sending Touch (ACTION_UP): 0:(763.8292,1823.0552)
+[17:59:22][DEBUG] Sleeping for 300 milliseconds
+[17:59:22][DEBUG] :Sending Key (ACTION_DOWN): 25    // KEYCODE_VOLUME_DOWN
+[17:59:22][DEBUG] :Sending Key (ACTION_UP): 25    // KEYCODE_VOLUME_DOWN
+[17:59:22][DEBUG] Sleeping for 300 milliseconds
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(0.0,-3.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-1.0,-2.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,1.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,2.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(3.0,-2.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(1.0,4.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-2.0,-3.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(2.0,0.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-4.0,0.0)
+[17:59:22][DEBUG] :Sending Trackball (ACTION_MOVE): 0:(-5.0,-5.0)
+[17:59:22][DEBUG] //[calendar_time:2025-05-20 17:59:23.633  system_uptime:1327724]
+[17:59:22][DEBUG] // Sending event #400
+[17:59:22][DEBUG] :Sending Touch (ACTION_DOWN): 0:(956.0,1397.0)
+[17:59:22][DEBUG] :Sending Touch (ACTION_POINTER_DOWN 1): 0:(952.70056,1398.7415) 1:(407.0,677.0)
+[17:59:22][DEBUG] :Sending Touch (ACTION_MOVE): 0:(941.85406,1399.1724) 1:(413.57642,681.72266)
+[17:59:22][DEBUG] :Sending Touch (ACTION_MOVE): 0:(923.3709,1400.0688) 1:(422.50046,689.6241)
+[17:59:22][DEBUG] :Sending Touch (ACTION_MOVE): 0:(914.9418,1401.4899) 1:(428.27032,703.09644)
+[17:59:22][DEBUG] :Sending Touch (ACTION_POINTER_UP 1): 0:(913.37244,1403.1827) 1:(438.34262,707.7532)
+[17:59:22][DEBUG] :Sending Touch (ACTION_UP): 0:(903.16846,1404.7355)
+[17:59:22][DEBUG] Sleeping for 300 milliseconds
+[17:59:23][DEBUG] :Sending Touch (ACTION_DOWN): 0:(751.0,670.0)
+[17:59:23][DEBUG] :Sending Touch (ACTION_UP): 0:(750.6808,679.1736)
+[17:59:23][DEBUG] Sleeping for 300 milliseconds
+[17:59:23][DEBUG] :Sending Key (ACTION_DOWN): 100    // KEYCODE_BUTTON_Y
+[17:59:23][DEBUG] :Sending Key (ACTION_UP): 100    // KEYCODE_BUTTON_Y
+[17:59:23][DEBUG] Sleeping for 300 milliseconds
+[17:59:23][DEBUG] // activityResuming(com.svw.sc.mos)
+[17:59:23][INFO] 测试报告已生成: monkey_results\report_20250520-175855.txt
