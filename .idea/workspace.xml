@@ -5,15 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fc012987-0c04-4a14-bab5-bc9fc406698e" name="Default Changelist" comment="Default Changelist">
-      <change afterPath="$PROJECT_DIR$/test_data/login.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/自动化 - 副本.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/自动化 - 副本.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/base/Request.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/Request.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/base/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/logger.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/base/logger_helper.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/logger_helper.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/base/screenshot_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/base/screenshot_utils.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/excel_data/新建 XLSX 工作表.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/excel_data/新建 XLSX 工作表.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test_case/fasongbaogao.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_case/fasongbaogao.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test_case/test_denglufangxiang.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_case/test_denglufangxiang.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_case/monkey截图日志.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_case/monkey截图日志.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_case/yace123.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_case/yace.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test_case/yuyueshijiaNO.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_case/yuyueshijiaNO.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -71,124 +71,139 @@
     <option name="showLibraryContents" value="true" />
     <option name="showMembers" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python 测试.123.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.124.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.14.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.ceshiceliangbangding.TestExample 的 pytest.executor": "Run",
-    "Python 测试.conftest.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.dengluhouxujiekoudiaoyong.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.dengluquanxianliebiao.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.dingdanqudiyigeshangping.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.huoqushangpingliebiaodi2geshangpingxiadang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.liebiaotiqudi3geshangping.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.login.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.pytest (ceshiceliangbangding.py 内).executor": "Run",
-    "Python 测试.pytest (conftest.py 内).executor": "Run",
-    "Python 测试.pytest (custom_logging.py 内).executor": "Run",
-    "Python 测试.pytest (denglu_APPtoken_chaxuncheliang.py 内).executor": "Run",
-    "Python 测试.pytest (duquceshiyongli.py 内).executor": "Run",
-    "Python 测试.pytest (huoqushouchangjia.py 内).executor": "Run",
-    "Python 测试.pytest (monkey  baogao.py 内).executor": "Run",
-    "Python 测试.pytest (test_demo1.py 内).executor": "Run",
-    "Python 测试.pytest (test_denglufangxiang.py 内).executor": "Run",
-    "Python 测试.pytest (test_example.py 内).executor": "Run",
-    "Python 测试.pytest (test_getRequestJson jiekouceshiyongli.py 内).executor": "Run",
-    "Python 测试.pytest (test_post.py 内).executor": "Run",
-    "Python 测试.pytest (test_sample.py 内).executor": "Run",
-    "Python 测试.pytest for 123.TestExample.executor": "Run",
-    "Python 测试.shili.test_example 的 pytest.executor": "Run",
-    "Python 测试.shiyongquanjubianliangshuju.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_case.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_case.shiyong.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_case.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_denglufangxiang.TestLogin 的 pytest.executor": "Run",
-    "Python 测试.test_denglufangxiang.TestLogin.test_login_success 的 pytest.executor": "Run",
-    "Python 测试.test_denglufangxiang.TestLogin.test_password_is_null 的 pytest.executor": "Run",
-    "Python 测试.test_denglufangxiang.TestLogin.test_password_is_wrong 的 pytest.executor": "Run",
-    "Python 测试.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_example.TestExample 的 pytest.executor": "Run",
-    "Python 测试.test_example.TestExample.test_another_request 的 pytest.executor": "Run",
-    "Python 测试.test_example.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python 测试.test_example.test_example_function 的 pytest.executor": "Run",
-    "Python 测试.test_getRequestJson jiekouceshiyongli.TestRequestOne.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.test_huoqushouchangjia.TestRequestOne 的 pytest.executor": "Run",
-    "Python 测试.test_huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor": "Run",
-    "Python 测试.yuyueshijiaNO.TestExample 的 pytest.executor": "Run",
-    "Python 测试.yuyueshijiaNO.TestExample.test_post_example 的 pytest.executor": "Run",
-    "Python.14.executor": "Run",
-    "Python.Appium 进入vw APP.executor": "Run",
-    "Python.MONKEY WANGZHENG.executor": "Run",
-    "Python.Request.executor": "Run",
-    "Python._callers.executor": "Run",
-    "Python.appium_myapp.executor": "Run",
-    "Python.assert_utils.executor": "Run",
-    "Python.conftest (1).executor": "Run",
-    "Python.conftest.executor": "Run",
-    "Python.duquwenjianzhixingjieguo.executor": "Run",
-    "Python.fasongbaogao.executor": "Run",
-    "Python.generate_report.executor": "Run",
-    "Python.handle.json.executor": "Run",
-    "Python.handle_apirequest.executor": "Run",
-    "Python.handle_exceldata.executor": "Run",
-    "Python.handle_init.executor": "Run",
-    "Python.handle_log.executor": "Run",
-    "Python.logger.executor": "Run",
-    "Python.logging.executor": "Run",
-    "Python.login_utils.executor": "Run",
-    "Python.monkey.executor": "Run",
-    "Python.monkeyrizhimd.executor": "Run",
-    "Python.monkeyyoujietu.executor": "Run",
-    "Python.monkey截图日志.executor": "Run",
-    "Python.my_logging (1).executor": "Run",
-    "Python.my_logging.executor": "Run",
-    "Python.namedlist.executor": "Run",
-    "Python.request_utils.executor": "Run",
-    "Python.run_all.executor": "Run",
-    "Python.run_tests.executor": "Run",
-    "Python.run_tests_with_allure (1).executor": "Run",
-    "Python.run_tests_with_allure.executor": "Run",
-    "Python.scratch_1.executor": "Run",
-    "Python.screenshot_utils.executor": "Run",
-    "Python.script.executor": "Run",
-    "Python.some_module.executor": "Run",
-    "Python.venv.executor": "Run",
-    "Python.vw账号登录.executor": "Run",
-    "Python.登录+获取APPtoken+发送到车.executor": "Run",
-    "Python.登录断言.executor": "Run",
-    "Python.直接进入对应元素.executor": "Run",
-    "Python.自动乱点测试崩溃情况no.executor": "Run",
-    "Python.获取收藏夹中家和地址.executor": "Run",
-    "Python.通过指定的VIN号查询车辆的绑定状态信息.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/自动化 - 副本",
-    "settings.editor.selected.configurable": "File.Encoding"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python 测试.123.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.124.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.14.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.base.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.ceshiceliangbangding.TestExample 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.conftest.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.denglu_APPtoken_chaxuncheliang.TestExample 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.dengluhouxujiekoudiaoyong.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.dengluquanxianliebiao.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.denglvhoudiaoyongqitajiekou.test_login_and_api_call 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.dingdanqudiyigeshangping.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.huoqushangpingliebiaodi2geshangpingxiadang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.liebiaotiqudi3geshangping.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.login.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (ceshiceliangbangding.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (conftest.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (custom_logging.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (denglu_APPtoken_chaxuncheliang.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (duquceshiyongli.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (huoqushouchangjia.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (monkey  baogao.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_demo1.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_denglufangxiang.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_example.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_getRequestJson jiekouceshiyongli.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_post.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest (test_sample.py 内).executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.pytest for 123.TestExample.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.shili.test_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.shiyongquanjubianliangshuju.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_access_token_quanjubianliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_case.denglu_APPtoken_chaxuncheliang.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_case.shiyong.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_case.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglufangxiang.TestLogin 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglufangxiang.TestLogin.test_login_success 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglufangxiang.TestLogin.test_password_is_null 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglufangxiang.TestLogin.test_password_is_wrong 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_denglukuangjia.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.TestExample 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.TestExample.test_another_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_example.test_example_function 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_getRequestJson jiekouceshiyongli.TestRequestOne.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_huoqushouchangjia.TestRequestOne 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.test_huoqushouchangjia.TestRequestOne.test_api_request 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.token.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.yuyueshijiaNO.TestExample 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python 测试.yuyueshijiaNO.TestExample.test_post_example 的 pytest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.14.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Appium 进入vw APP.executor&quot;: &quot;Run&quot;,
+    &quot;Python.MONKEY WANGZHENG.executor&quot;: &quot;Run&quot;,
+    &quot;Python.POI 接口.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Request.executor&quot;: &quot;Run&quot;,
+    &quot;Python._callers.executor&quot;: &quot;Run&quot;,
+    &quot;Python.appium_myapp.executor&quot;: &quot;Run&quot;,
+    &quot;Python.assert_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.conftest (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.conftest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cookie.executor&quot;: &quot;Run&quot;,
+    &quot;Python.denglvhoudiaoyongqitajiekou.executor&quot;: &quot;Run&quot;,
+    &quot;Python.duquwenjianzhixingjieguo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fasongbaogao.executor&quot;: &quot;Run&quot;,
+    &quot;Python.feed流接口.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fengzhuangqingqiuluoji,zidongshuaxintoken.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generate_report.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle.json.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_apirequest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_exceldata.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_init.executor&quot;: &quot;Run&quot;,
+    &quot;Python.handle_log.executor&quot;: &quot;Run&quot;,
+    &quot;Python.jiangtokenshezhiweiquanjubianliang.executor&quot;: &quot;Run&quot;,
+    &quot;Python.jioabiao.executor&quot;: &quot;Run&quot;,
+    &quot;Python.logger.executor&quot;: &quot;Run&quot;,
+    &quot;Python.logging.executor&quot;: &quot;Run&quot;,
+    &quot;Python.login_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkey jietu rizhi baogao.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkey.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkeyrizhimd.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkeyyoujietu.executor&quot;: &quot;Run&quot;,
+    &quot;Python.monkey截图日志.executor&quot;: &quot;Run&quot;,
+    &quot;Python.my_logging (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.my_logging.executor&quot;: &quot;Run&quot;,
+    &quot;Python.namedlist.executor&quot;: &quot;Run&quot;,
+    &quot;Python.qiangzhishuaxintoken.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_all.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_tests.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_tests_with_allure (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_tests_with_allure.executor&quot;: &quot;Run&quot;,
+    &quot;Python.scratch_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.screenshot_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.script.executor&quot;: &quot;Run&quot;,
+    &quot;Python.some_module.executor&quot;: &quot;Run&quot;,
+    &quot;Python.venv.executor&quot;: &quot;Run&quot;,
+    &quot;Python.vw账号登录.executor&quot;: &quot;Run&quot;,
+    &quot;Python.yace123.executor&quot;: &quot;Run&quot;,
+    &quot;Python.登录+获取APPtoken+发送到车.executor&quot;: &quot;Run&quot;,
+    &quot;Python.登录+获取APPtoken.executor&quot;: &quot;Run&quot;,
+    &quot;Python.登录断言.executor&quot;: &quot;Run&quot;,
+    &quot;Python.直接进入对应元素.executor&quot;: &quot;Run&quot;,
+    &quot;Python.自动乱点测试崩溃情况no.executor&quot;: &quot;Run&quot;,
+    &quot;Python.获取收藏夹中家和地址.executor&quot;: &quot;Run&quot;,
+    &quot;Python.获取用户信息详情.executor&quot;: &quot;Run&quot;,
+    &quot;Python.通过指定的VIN号查询车辆的绑定状态信息.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/自动化 - 副本&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/新建临时文件": [
-      "yaml",
-      "JSON"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/新建临时文件&quot;: [
+      &quot;yaml&quot;,
+      &quot;JSON&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\自动化 - 副本\base" />
+      <recent name="D:\自动化 - 副本\test_case\爱车页" />
+      <recent name="D:\自动化 - 副本\common" />
       <recent name="D:\自动化 - 副本\test_data" />
       <recent name="D:\自动化 - 副本" />
-      <recent name="D:\自动化 - 副本\base" />
-      <recent name="C:\Users\admin\AppData\Roaming\JetBrains\PyCharmCE2024.3\scratches\Appium" />
-      <recent name="D:\自动化 - 副本\test_cases" />
     </key>
   </component>
-  <component name="RunManager" selected="Python 测试.test_denglufangxiang.TestLogin.test_password_is_wrong 的 pytest">
-    <configuration name="登录+获取APPtoken+发送到车" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python 测试.denglvhoudiaoyongqitajiekou.test_login_and_api_call 的 pytest">
+    <configuration name="登录+获取APPtoken" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="自动化 - 副本" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -201,7 +216,51 @@
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$APPLICATION_CONFIG_DIR$/scratches/VW python 接口/登录+获取APPtoken+发送到车.py" />
+      <option name="SCRIPT_NAME" value="$APPLICATION_CONFIG_DIR$/scratches/VW python 接口/登录+获取APPtoken.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="denglvhoudiaoyongqitajiekou" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="自动化 - 副本" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="D:\自动化 - 副本\test_case\爱车页\denglvhoudiaoyongqitajiekou.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="fengzhuangqingqiuluoji" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="自动化 - 副本" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/base" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="D:\自动化 - 副本\base\fengzhuangqingqiuluoji.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -232,21 +291,43 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="pytest (test_denglufangxiang.py 内)" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+    <configuration name="mos_api" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="自动化 - 副本" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/base" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="D:\自动化 - 副本\base\mos_api.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="denglvhoudiaoyongqitajiekou.test_login_and_api_call 的 pytest" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
       <module name="自动化 - 副本" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case/爱车页" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_keywords" value="&quot;&quot;" />
       <option name="_new_parameters" value="&quot;&quot;" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/test_case/test_denglufangxiang.py&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <option name="_new_target" value="&quot;denglvhoudiaoyongqitajiekou.test_login_and_api_call&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
     <configuration name="test_case.框架登录.TestExample.test_post_example 的 pytest" type="tests" factoryName="py.test" nameIsGenerated="true">
@@ -266,73 +347,21 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="test_denglufangxiang.TestLogin 的 pytest" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="自动化 - 副本" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;test_denglufangxiang.TestLogin&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="test_denglufangxiang.TestLogin.test_login_success 的 pytest" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="自动化 - 副本" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;test_denglufangxiang.TestLogin.test_login_success&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="test_denglufangxiang.TestLogin.test_password_is_wrong 的 pytest" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="自动化 - 副本" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test_case" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;test_denglufangxiang.TestLogin.test_password_is_wrong&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
     <list>
+      <item itemvalue="Python.登录+获取APPtoken" />
+      <item itemvalue="Python.denglvhoudiaoyongqitajiekou" />
+      <item itemvalue="Python.fengzhuangqingqiuluoji" />
       <item itemvalue="Python.main" />
-      <item itemvalue="Python.登录+获取APPtoken+发送到车" />
+      <item itemvalue="Python.mos_api" />
+      <item itemvalue="Python 测试.denglvhoudiaoyongqitajiekou.test_login_and_api_call 的 pytest" />
       <item itemvalue="Python 测试.test_case.框架登录.TestExample.test_post_example 的 pytest" />
-      <item itemvalue="Python 测试.pytest (test_denglufangxiang.py 内)" />
-      <item itemvalue="Python 测试.test_denglufangxiang.TestLogin.test_login_success 的 pytest" />
-      <item itemvalue="Python 测试.test_denglufangxiang.TestLogin.test_password_is_wrong 的 pytest" />
-      <item itemvalue="Python 测试.test_denglufangxiang.TestLogin 的 pytest" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python 测试.test_denglufangxiang.TestLogin.test_password_is_wrong 的 pytest" />
-        <item itemvalue="Python 测试.test_denglufangxiang.TestLogin.test_login_success 的 pytest" />
-        <item itemvalue="Python.登录+获取APPtoken+发送到车" />
-        <item itemvalue="Python 测试.test_denglufangxiang.TestLogin 的 pytest" />
-        <item itemvalue="Python 测试.pytest (test_denglufangxiang.py 内)" />
+        <item itemvalue="Python 测试.denglvhoudiaoyongqitajiekou.test_login_and_api_call 的 pytest" />
+        <item itemvalue="Python.denglvhoudiaoyongqitajiekou" />
+        <item itemvalue="Python.mos_api" />
+        <item itemvalue="Python.登录+获取APPtoken" />
       </list>
     </recent_temporary>
   </component>
@@ -371,7 +400,15 @@
       <option name="project" value="LOCAL" />
       <updated>1747019293175</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Default Changelist">
+      <option name="closed" value="true" />
+      <created>1747721900423</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1747721900423</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -441,6 +478,16 @@
           <url>file://$PROJECT_DIR$/test_case/shiyong.py</url>
           <line>40</line>
           <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/test_case/liebiaotiqudi3geshangping.py</url>
+          <line>6</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/test_case/denglu_APPtoken_chaxuncheliang.py</url>
+          <line>4</line>
+          <option name="timeStamp" value="9" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

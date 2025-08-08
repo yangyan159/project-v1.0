@@ -1,8 +1,3 @@
-
-
-import custom_logging
-import os
-
 def get_logger(name=None):
     logger = logging.getLogger(name)
     logger.setLevel(logging.DEBUG)

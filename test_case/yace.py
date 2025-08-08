@@ -13,8 +13,8 @@ class LoadTester:
         # 基础配置
         self.BASE_URL = "https://api-uat.mos.csvw.com"
         self.ENDPOINT = "/mos/operation/home/api/v2/app/brand/homePage/page"
-        self.CONCURRENT_USERS = 5      # 并发用户数
-        self.TOTAL_REQUESTS = 5      # 总请求数
+        self.CONCURRENT_USERS = 20      # 并发用户数
+        self.TOTAL_REQUESTS = 20      # 总请求数
         self.TIMEOUT = 30               # 超时时间(秒)
 
         # 统计变量

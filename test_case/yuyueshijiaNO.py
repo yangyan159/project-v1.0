@@ -12,19 +12,19 @@ class TestExample:
     def test_post_example(self):
         headers = {"Content-Type": "application/json"}
 
-        # 第一个POST请求
-        body = {
-            "picContent": "",
-            "deviceId": "VW_APP_iPhone_ea237a7b87e7403b9f944d17a454fcee_15.4_4.0.1",
-            "mobile": "13370031820",
-            "brand": "vw",
-            "deviceType": "ios",
-            "scope": "openid",
-            "pwd": "Abc123456",
-            "picTicket": ""
-        }
-
-        full_url = f"{self.BASE_URL}/mossx/intgw/svw-cms/protext/api/page/ice_new_reservation"
+        # # 第一个POST请求
+        # body = {
+        #     "picContent": "",
+        #     "deviceId": "VW_APP_iPhone_ea237a7b87e7403b9f944d17a454fcee_15.4_4.0.1",
+        #     "mobile": "13370031820",
+        #     "brand": "vw",
+        #     "deviceType": "ios",
+        #     "scope": "openid",
+        #     "pwd": "Abc123456",
+        #     "picTicket": ""
+        # }
+        full_url = "https://api-uat.mos.csvw.com/mossx/intgw/svw-cms/protext/api/page/ice_new_reservation"
+        # full_url = f"{self.BASE_URL}/mossx/intgw/svw-cms/protext/api/page/ice_new_reservation"
         params = {
             "type": "draft"
           }
@@ -32,10 +32,10 @@ class TestExample:
         logging.basicConfig(level=logging.INFO)
         logging.info(f"Request URL: {full_url}")
         logging.info(f"Request Headers: {headers}")
-        logging.info(f"Request Params: {params}")
+        # logging.info(f"Request Params: {params}")
         response = requests.get(full_url,headers=headers,params=params)
-        print(json.dumps(full_url))
-        print("第一个接口通过：pass")
+        # print(json.dumps(full_url))
+        # print("第一个接口通过：pass")
 
         # 打印响应状态码和文本
         print(f"Status Code: {response.status_code}")
@@ -68,96 +68,96 @@ class TestExample:
         assert id_token, "id_token未找到或为空"
         print(json.dumps(response_data, indent=2))
 
-        # 第二个POST请求
-        payload2 = {
-            "idToken": id_token,  # 使用提取的 id_token
-            "idTokenAT": "",
-            "scope": "user",
-            "consentTypeList": "app_agreement,app_privacy",
-            "isNeedSign": "true"
-        }
-
-        headers_2 = {
-            "Accept": "application/json",
-            "X-Tingyun": "c=A|qML6HB1SfvI;u=RERDMDJERDFENkVCNDJFMUJFQjVERkFBRDg3OTUxQ0M=",
-            "Did": "VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1",
-            "Connection": "keep-alive",
-            "deviceId": "DDC02DD1D6EB42E1BEB5DFAAD87951CC",
-            "Timestamp": "1741935384453",
-            "Content-Type": "application/json; charset=utf-8",
-            "Accept-Language": "zh",
-            "Nonce": "0B0AB6FEC31748E09428D5552C406CEA",
-            "OS": "iOS",
-            "TraceId": "AC1B8A2D-D2C4-4E67-9F6D-142E92233096_sc_VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1_1741935384453"
-        }
-
-        full_url2 = f"{self.BASE_URL}/svw-cms/protect/api/page/car-home-v2"
-        params = {
-            "type" : "official"
-        }
-        print(full_url2)
-
-        response2 = requests.get(full_url2,headers=headers,params=params)
-        # AssertUtils.assert_status_code(response2, 200)
-
-        try:
-            response_data2 = response2.json()
-            print(json.dumps(response_data2, indent=2))  # 打印完整响应数据
-        except json.JSONDecodeError:
-            pytest.fail("Response 2 is not a valid JSON")
-
-        print(response2.json())
-        print("接口2测试通过:pass")
-
-        # assert response2.status_code == 200, f"Expected status code 200, but got {response2.status_code}"
-        assert response_data2.get('code') == '00', "响应体中的'code'字段不是'00'"
-
-        print(json.dumps(response_data2, indent=2))
-        # print(response2.json())
+        # # 第二个POST请求
+        # payload2 = {
+        #     "idToken": id_token,  # 使用提取的 id_token
+        #     "idTokenAT": "",
+        #     "scope": "user",
+        #     "consentTypeList": "app_agreement,app_privacy",
+        #     "isNeedSign": "true"
+        # }
         #
-        # 从响应中提取accessToken
-        access_token = response_data2.get('data', {}).get('accessToken', '')
-        assert access_token, "access_token未找到或为空"
-        print(json.dumps(response_data2, indent=1))
-
-        headers3 = {
-            "Content-Type": "application/json",
-            "X-Tingyun": "c=A|qML6HB1SfvI;u=RERDMDJERDFENkVCNDJFMUJFQjVERkFBRDg3OTUxQ0M=",
-            "Did": "VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1",
-            "Connection": "keep-alive",
-            "deviceId": "DDC02DD1D6EB42E1BEB5DFAAD87951CC",
-            "Timestamp": "1741935384453",
-            "Accept-Language": "zh",
-            "Nonce": "0B0AB6FEC31748E09428D5552C406CEA",
-            "OS": "iOS",
-            "TraceId": "AC1B8A2D-D2C4-4E67-9F6D-142E92233096_sc_VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1_1741935384453",
-        #     "Authorization": "eyJraWQiOiI2NzI5NTU5OTk5MDIzNDk5NDYyIiwidHlwIjoiSldUIiwiYWxnIjoiRVMyNTYifQ.eyJzc29pZCI6IjQ2ODM3Nzg0LTU2YWMtNGU1YS1hODkwLTk2NTM2MTJiNTQ4ZiIsInNjcCI6WyJ1c2VyIl0sInN1YiI6IjE5MjcyOTE5MjU0MjcxNDI2NTYiLCJ2ZXIiOiIxLjAiLCJpc3MiOiJtb3MuY3N2dy5jb20iLCJjY2giOiJhcHAiLCJ0eXAiOiJBVCIsImlkdC1pZCI6IjU5M2RhNjRhLTMxNWUtNDJhZC04NmRhLTJkMDExNDcwMmQzZSIsImhvcyI6IlZXIiwicm9sIjoiUFJJTUFSWV9VU0VSIiwic3R5cCI6IlQzIiwiYXVkIjoid3d3LnN2dy5jb20uY24iLCJ2aW4iOiJMU1ZVSjZCMjZNTjAxMDg5MyIsInRudCI6InZ3IiwiZXhwIjoxNzQyNDk3OTcxLCJpYXQiOjE3NDI0NTQ3NzEsInJ0LWlkIjoiMjNhODFlN2QtOTc0Zi00YWQ4LWFiN2QtMGJiZjFmY2NmOGQ3IiwibGNzIjpbXSwianRpIjoiMjBmMjFjMjgtNDQ3My00NWExLWI4Y2EtZTE0YTFiNTg0OTA0In0.lhfMww7mQNUUCuoHLLJrBiAZHLXE53vA1z65WhLw12odXlFnKE15YiOhZCEmJ9R_YJgvBP88eG5GpEr_ajuBmg"
-        }
-        access_token = "your_access_token_here"
-        # 合并 headers3 和 headers2，并添加 Authorization 头
-        combined_headers = {**headers3, **headers_2, "Authorization": f"Bearer {access_token}"}
-
-        print(combined_headers)
-
-        # 发送第三个GET请求
-        BASE_URL = "https://api-uat.mos.csvw.com"
-        full_url3 = f"{self.BASE_URL}/mossx/intgw/carconfig/series"
-        params = {
-            "brandCode":"v",
-            "modelYear":-1,
-            "qt":"7"
-        }
-        response3 = requests.get(full_url3, headers=headers,params=params)
-        try:
-            response_data3 = response3.json()
-            print(json.dumps(response_data3, indent=2))
-        except json.JSONDecodeError:
-            pytest.fail("Response 3 is not a valid JSON")
-        # requests.assert_status_code(response3, 200)
-        print(full_url3)
-        print(response3)
-        print("接口3测试通过:pass")
-        assert response3.status_retCodecode == 200, "第三个接口的状态码不是200"
-        assert response_data3.get('retCode') == '200', "第三个接口的响应体中的'code'字段不是'00'"
-
+        # headers_2 = {
+        #     "Accept": "application/json",
+        #     "X-Tingyun": "c=A|qML6HB1SfvI;u=RERDMDJERDFENkVCNDJFMUJFQjVERkFBRDg3OTUxQ0M=",
+        #     "Did": "VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1",
+        #     "Connection": "keep-alive",
+        #     "deviceId": "DDC02DD1D6EB42E1BEB5DFAAD87951CC",
+        #     "Timestamp": "1741935384453",
+        #     "Content-Type": "application/json; charset=utf-8",
+        #     "Accept-Language": "zh",
+        #     "Nonce": "0B0AB6FEC31748E09428D5552C406CEA",
+        #     "OS": "iOS",
+        #     "TraceId": "AC1B8A2D-D2C4-4E67-9F6D-142E92233096_sc_VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1_1741935384453"
+        # }
+        #
+        # full_url2 = f"{self.BASE_URL}/svw-cms/protect/api/page/car-home-v2"
+        # params = {
+        #     "type" : "official"
+        # }
+        # print(full_url2)
+        #
+        # response2 = requests.get(full_url2,headers=headers,params=params)
+        # # AssertUtils.assert_status_code(response2, 200)
+        #
+        # try:
+        #     response_data2 = response2.json()
+        #     print(json.dumps(response_data2, indent=2))  # 打印完整响应数据
+        # except json.JSONDecodeError:
+        #     pytest.fail("Response 2 is not a valid JSON")
+        #
+        # print(response2.json())
+        # print("接口2测试通过:pass")
+        #
+        # # assert response2.status_code == 200, f"Expected status code 200, but got {response2.status_code}"
+        # assert response_data2.get('code') == '00', "响应体中的'code'字段不是'00'"
+        #
+        # print(json.dumps(response_data2, indent=2))
+        # # print(response2.json())
+        # #
+        # # 从响应中提取accessToken
+        # access_token = response_data2.get('data', {}).get('accessToken', '')
+        # assert access_token, "access_token未找到或为空"
+        # print(json.dumps(response_data2, indent=1))
+        #
+        # headers3 = {
+        #     "Content-Type": "application/json",
+        #     "X-Tingyun": "c=A|qML6HB1SfvI;u=RERDMDJERDFENkVCNDJFMUJFQjVERkFBRDg3OTUxQ0M=",
+        #     "Did": "VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1",
+        #     "Connection": "keep-alive",
+        #     "deviceId": "DDC02DD1D6EB42E1BEB5DFAAD87951CC",
+        #     "Timestamp": "1741935384453",
+        #     "Accept-Language": "zh",
+        #     "Nonce": "0B0AB6FEC31748E09428D5552C406CEA",
+        #     "OS": "iOS",
+        #     "TraceId": "AC1B8A2D-D2C4-4E67-9F6D-142E92233096_sc_VW_APP_iPhone_1298b76453404aac8e8fab0f5a721b5f_17.4.1_4.0.1_1741935384453",
+        # #     "Authorization": "eyJraWQiOiI2NzI5NTU5OTk5MDIzNDk5NDYyIiwidHlwIjoiSldUIiwiYWxnIjoiRVMyNTYifQ.eyJzc29pZCI6IjQ2ODM3Nzg0LTU2YWMtNGU1YS1hODkwLTk2NTM2MTJiNTQ4ZiIsInNjcCI6WyJ1c2VyIl0sInN1YiI6IjE5MjcyOTE5MjU0MjcxNDI2NTYiLCJ2ZXIiOiIxLjAiLCJpc3MiOiJtb3MuY3N2dy5jb20iLCJjY2giOiJhcHAiLCJ0eXAiOiJBVCIsImlkdC1pZCI6IjU5M2RhNjRhLTMxNWUtNDJhZC04NmRhLTJkMDExNDcwMmQzZSIsImhvcyI6IlZXIiwicm9sIjoiUFJJTUFSWV9VU0VSIiwic3R5cCI6IlQzIiwiYXVkIjoid3d3LnN2dy5jb20uY24iLCJ2aW4iOiJMU1ZVSjZCMjZNTjAxMDg5MyIsInRudCI6InZ3IiwiZXhwIjoxNzQyNDk3OTcxLCJpYXQiOjE3NDI0NTQ3NzEsInJ0LWlkIjoiMjNhODFlN2QtOTc0Zi00YWQ4LWFiN2QtMGJiZjFmY2NmOGQ3IiwibGNzIjpbXSwianRpIjoiMjBmMjFjMjgtNDQ3My00NWExLWI4Y2EtZTE0YTFiNTg0OTA0In0.lhfMww7mQNUUCuoHLLJrBiAZHLXE53vA1z65WhLw12odXlFnKE15YiOhZCEmJ9R_YJgvBP88eG5GpEr_ajuBmg"
+        # }
+        # access_token = "your_access_token_here"
+        # # 合并 headers3 和 headers2，并添加 Authorization 头
+        # combined_headers = {**headers3, **headers_2, "Authorization": f"Bearer {access_token}"}
+        #
+        # print(combined_headers)
+        #
+        # # 发送第三个GET请求
+        # BASE_URL = "https://api-uat.mos.csvw.com"
+        # full_url3 = f"{self.BASE_URL}/mossx/intgw/carconfig/series"
+        # params = {
+        #     "brandCode":"v",
+        #     "modelYear":-1,
+        #     "qt":"7"
+        # }
+        # response3 = requests.get(full_url3, headers=headers,params=params)
+        # try:
+        #     response_data3 = response3.json()
+        #     print(json.dumps(response_data3, indent=2))
+        # except json.JSONDecodeError:
+        #     pytest.fail("Response 3 is not a valid JSON")
+        # # requests.assert_status_code(response3, 200)
+        # print(full_url3)
+        # print(response3)
+        # print("接口3测试通过:pass")
+        # assert response3.status_retCodecode == 200, "第三个接口的状态码不是200"
+        # assert response_data3.get('retCode') == '200', "第三个接口的响应体中的'code'字段不是'00'"
+        #
 

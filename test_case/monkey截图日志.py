@@ -8,6 +8,8 @@ from datetime import datetime
 from PIL import Image  # 用于截图裁剪
 from base.screenshot_utils import Screenshot
 from base.some_module import generate_report  # 替换为实际库名
+# from common.custom_logging import custom_logging
+
 
 
 class Screenshot:
@@ -192,11 +194,11 @@ def run_enhanced_monkey_test(package_name, event_count=5000, throttle=300, scree
                 # 触发截图
                 Screenshot(f"crash_{crash_count}")
                 # 定时截图
-                # if event_count > 0 and screenshot_interval > 0:
-                #     current_events = process.poll()
-                #     if current_events is not None and current_events % screenshot_interval == 0:
-                #         screenshot_count += 1
-                #         Screenshot(f"event_{screenshot_count}")
+                if event_count > 0 and screenshot_interval > 0:
+                    current_events = process.poll()
+                    if current_events is not None and current_events % screenshot_interval == 0:
+                        screenshot_count += 1
+                        Screenshot(f"event_{screenshot_count}")
                 # 定时截图检查
                 if (screenshot_interval > 0 and
                         current_events >= last_screenshot_event + screenshot_interval):

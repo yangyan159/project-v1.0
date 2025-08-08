@@ -1,7 +1,3 @@
-
-import custom_logging
-import os
-
 def get_logger(name=None):
     """
     获取一个日志记录器实例。
